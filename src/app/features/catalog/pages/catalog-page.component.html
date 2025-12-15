@@ -1,0 +1,36 @@
+<section class="p-6">
+    <div class="flex items-center justify-between">
+      <h1 class="text-2xl font-bold">Catálogo</h1>
+
+      <!-- placeholder: navegación a un item -->
+      <a class="btn btn-primary btn-sm" [routerLink]="['/item', 1]">
+        Ver ejemplo item
+      </a>
+    </div>
+
+    <p class="mt-2 opacity-70">
+      Página inicial del catálogo (SPA, Tailwind + DaisyUI).
+    </p>
+
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <article class="card bg-base-100 shadow">
+        <div class="card-body">
+          <h2 class="card-title">Producto demo</h2>
+          <p class="opacity-70">Aquí irá el grid real desde json-server.</p>
+          <div class="card-actions justify-end">
+            <button class="btn btn-outline btn-sm">Añadir</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card bg-base-100 shadow">
+        <div class="card-body">
+          <h2 class="card-title">Servicio demo</h2>
+          <p class="opacity-70">Más adelante: clases, bonos, membresías.</p>
+          <div class="card-actions justify-end">
+            <button class="btn btn-outline btn-sm">Añadir</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>

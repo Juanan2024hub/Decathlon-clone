@@ -1,0 +1,22 @@
+<div class="min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="navbar bg-base-100 shadow">
+      <div class="flex-1 px-4 font-bold text-lg">
+        Decathlon Clone
+      </div>
+      <nav class="flex-none gap-2 px-4">
+        <a class="btn btn-ghost btn-sm" routerLink="/catalog">Catálogo</a>
+        <a class="btn btn-ghost btn-sm" routerLink="/cart">Carrito</a>
+      </nav>
+    </header>
+
+    <!-- Content -->
+    <main class="flex-1">
+      <router-outlet />
+    </main>
+
+    <!-- Footer -->
+    <footer class="p-4 text-center text-sm opacity-60">
+      © {{ year }} · Demo Angular 20
+    </footer>
+  </div>
