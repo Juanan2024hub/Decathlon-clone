@@ -4,7 +4,7 @@ export const routes: Routes = [
   {
     path: '',
     loadChildren: () =>
-      import('./features/shell/routes').then(m => m.SHELL_ROUTES),
+      import('./features/shell/shellRoutes').then(m => m.SHELL_ROUTES),
   },
   { path: '**', redirectTo: '' },
 ];

@@ -5,7 +5,7 @@ import { RouterLink } from '@angular/router';
 
   selector: 'app-catalog-page',
   imports: [RouterLink],
-  templateUrl: './catalog-page.component.html',
+  templateUrl: './catalog-page.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
-export class CatalogPageComponent {}
+export class CatalogPage {}

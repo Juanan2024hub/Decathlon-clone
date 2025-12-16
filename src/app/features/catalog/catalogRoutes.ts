@@ -4,8 +4,8 @@ export const CATALOG_ROUTES: Routes = [
   {
     path: '',
     loadComponent: () =>
-      import('./pages/catalog-page.component.js').then(
-        (m) => m.CatalogPageComponent
+      import('./pages/catalog-page.js').then(
+        (m) => m.CatalogPage
       ),
   },
 ];
